@@ -1,0 +1,36 @@
+import R4C37a
+
+#print axioms R4C37a.binom_mobius_id
+#print axioms R4C37a.degree_mobius_extrapolation
+#print axioms R4C37a.gcd_tighten_sound
+#print axioms R4C37a.farkas_leaf_unsat
+#print axioms R4C37a.farkas_tree_unsat
+#print axioms R4C37a.farkas_tree_unsat_fast
+#print axioms R4C37a.farkas_tree_unsat_fast_split
+#print axioms R4C37a.control_kushilevitz_6_3_exact
+#print axioms R4C37a.control_tamper_farkas_rejected
+#print axioms R4C37a.unsat_m14_psl2_13
+#print axioms R4C37a.unsat_m14_psl2_7_a4
+#print axioms R4C37a.unsat_m14_c7c7_c4
+#print axioms R4C37a.unsat_m14_c2_3_c7
+#print axioms R4C37a.unsat_m14_c2_3_c7_dual
+#print axioms R4C37a.unsat_m14_c14
+#print axioms R4C37a.unsat_m14_d7_reg
+#print axioms R4C37a.cert_disjoint_01_23
+#print axioms R4C37a.cert_adjacent_01_12
+#print axioms R4C37a.refute_disjoint_01_23
+#print axioms R4C37a.refute_adjacent_01_12
+#print axioms R4C37a.deg4_m9_z2_le_one_poly
+#print axioms R4C37a.h9_sharpness_certified
+#print axioms R4C37a.h9_walsh_spectrum_certified
+#print axioms R4C37a.control_deg4_z2_tamper_rejected
+#print axioms R4C37a.c19_f_all_ones_zero
+#print axioms R4C37a.c19_k_in_123
+#print axioms R4C37a.c19_parseval_excess_nonneg_even
+#print axioms R4C37a.c19_w6_excess_bounds
+#print axioms R4C37a.c19_krawtchouk_table_exact
+#print axioms R4C37a.c19_krawtchouk_only_two_profiles
+#print axioms R4C37a.c19_p_card_and_n_bounds
+#print axioms R4C37a.c19_w4_zero_slack_mod4
+#print axioms R4C37a.c19_odd_vanishing_even_and_mod4
+#print axioms R4C37a.control_c19_tamper_slack8_admits_p4

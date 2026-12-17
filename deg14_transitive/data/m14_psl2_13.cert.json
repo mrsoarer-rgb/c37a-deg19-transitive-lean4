@@ -1,0 +1,1 @@
+{"opb": "groups_deg14_all/m14_psl2_13.opb", "vars": 12, "cons": 70, "certified": true, "exact_verified": true, "leaves": 1, "max_depth": 0, "secs": 0.019, "tree": {"leaf": true, "mults": [[12, 2149], [24, 7748], [28, 7748], [34, -51654], [43, 1005], [63, 3546], [65, 3546], [69, -22603]]}}

@@ -1,0 +1,92 @@
+{
+  "bundle": "C37a Degree 24 Primitive and Degree 19 Max-Transitive",
+  "cross_arch_replay": {
+    "aarch64_linux": {
+      "canonical_sha256": "e81d1f03c21acde81e7db38f8d462b1a0f8c73e84177f5842579dc9d43ca3081",
+      "elapsed_sec": 4.096,
+      "verified": true
+    },
+    "bit_for_bit_identical": true,
+    "x86_64_linux": {
+      "canonical_sha256": "e81d1f03c21acde81e7db38f8d462b1a0f8c73e84177f5842579dc9d43ca3081",
+      "elapsed_sec": 2.745,
+      "verified": true
+    }
+  },
+  "file_count": 14,
+  "files": {
+    "Proof Note.md": {
+      "bytes": 7228,
+      "sha256": "7181848474c2a428f8b581af8ee05a83cd5f84aadc61d291234d80e6ed1bbee8"
+    },
+    "README.md": {
+      "bytes": 2450,
+      "sha256": "8945ca7676d0182937b307e470cfcc6d347f330af93dc978560a325f182c67e2"
+    },
+    "data/deg19_agl18_theorem/19_6_g19_agl1_19_18.cert.json": {
+      "bytes": 290539,
+      "sha256": "ddaea710bb00e61357e040b20a5a22547dc68353bc29adb13acba30c6beae931"
+    },
+    "data/deg19_agl18_theorem/19_6_g19_agl1_19_18.opb": {
+      "bytes": 1365254,
+      "sha256": "30837ab368b40d4337cae476755257633b6ebcaabc824edbd78305b4af8e36e4"
+    },
+    "data/deg19_agl18_theorem/g19_agl1_19_18.txt": {
+      "bytes": 99,
+      "sha256": "9dca6b22349307fd53301a3d78e7754ee7225d274d614eaa5ca000f171b1897a"
+    },
+    "data/deg24_primitive_theorem/24_7_g24_psl2_23.cert.json": {
+      "bytes": 60023,
+      "sha256": "77b1fae4deb4b65d9521550bfdf1ae627eb07b2dda9dca860e08af9e398f2942"
+    },
+    "data/deg24_primitive_theorem/24_7_g24_psl2_23.opb": {
+      "bytes": 802937,
+      "sha256": "3f6c8a67d2af85ae1fd626c081ccd196b78207da961b0a401725064806977af2"
+    },
+    "data/deg24_primitive_theorem/g24_psl2_23.txt": {
+      "bytes": 191,
+      "sha256": "c8a6d1a63d1209cbb6cb2ea441df1f42528da1f2ef8dd173838c5a7a83f0c274"
+    },
+    "data/deg4_z2_theorem/h9_sharpness_witness.json": {
+      "bytes": 1058,
+      "sha256": "52252f32ba66d13cfa02296f1810e11ed2be76bb7f0023bcb5cffb72f0ec9cee"
+    },
+    "data/deg4_z2_theorem/path_2.cert.json": {
+      "bytes": 2692,
+      "sha256": "cc5d96695ca18267df342ee807f699b3a5b83dbaaeb43c2885cd7d28b537f7e2"
+    },
+    "data/deg4_z2_theorem/path_2.opb": {
+      "bytes": 119735,
+      "sha256": "f1d977cc06e9897dfe6053fe7d24987298d7f2e2f3f7ec7804dfe18317226e63"
+    },
+    "data/deg4_z2_theorem/two_disj_pairs.cert.json": {
+      "bytes": 2591,
+      "sha256": "228b4383dff1dd4b457d14bbf5b8653932d4554188fa77cf443c19366b5f1f0e"
+    },
+    "data/deg4_z2_theorem/two_disj_pairs.opb": {
+      "bytes": 120145,
+      "sha256": "79a4886443e7660be71a804bde3df6b1e96c8fb75e16d9c5de86c39f3cf5e3a0"
+    },
+    "verify_c37a_deg24_deg19_and_z2.py": {
+      "bytes": 28692,
+      "sha256": "0187398f0a56dd262233f95c4ee6cf03825886cf0b5cebd0799a24eaca0c0543"
+    }
+  },
+  "python_canonical_sha256": "e81d1f03c21acde81e7db38f8d462b1a0f8c73e84177f5842579dc9d43ca3081",
+  "python_verifier": "verify_c37a_deg24_deg19_and_z2.py",
+  "summary": {
+    "tamper_controls_rejected": "5/5",
+    "theorem_1_deg24_farkas_leaves": 90,
+    "theorem_1_deg24_opb_rows": 1432,
+    "theorem_1_psl2_23_order": 6072,
+    "theorem_2_agl1_19_order": 342,
+    "theorem_2_deg19_farkas_leaves": 283,
+    "theorem_2_deg19_opb_rows": 1882,
+    "theorem_3_deg4_depth0_cases": {
+      "path_2_rows": 292,
+      "two_disj_pairs_rows": 297
+    },
+    "theorem_3_h9_z2": 1,
+    "zero_floats": true
+  }
+}

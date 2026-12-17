@@ -1,0 +1,16 @@
+{
+  "target": "Boolean degree-sensitivity exponent C_37a (complete degree-19 transitive elimination, degree-14 transitive, degree-24 primitive, & unsymmetrized B_4 = 9)",
+  "version": "3.0.0",
+  "deg14_transitive_canonical_sha256": "1a1d3586eaad4b7c078a2adbc3efba755b75db498a6775d03265e4eafe9b112b",
+  "deg24_prim_deg19_agl18_canonical_sha256": "e81d1f03c21acde81e7db38f8d462b1a0f8c73e84177f5842579dc9d43ca3081",
+  "deg19_order57_and_deg4_n10_canonical_sha256": "2649ed266234b757360f0a8462475479f272f8f564ea39e058ca1e8a9d631ffb",
+  "deg19_c19_stages012_sha256": "c2f768cd2bae90e0c15cbdc3071c8a8bf2e55658ecead4df8c524c8e3d97cd4e",
+  "deg19_c19_lrat_proofs_verified": 72311,
+  "deg19_c19_lrat_failures": 0,
+  "deg19_c19_lrat_total_bytes": 951495045294,
+  "deg19_c19_lrat_ledger_gz_sha256": "2004f8292e96ee617b0ac445cf44df249b1e77b7a8c3fe9c7dd9b39ddbba0776",
+  "deg19_c19_lrat_tamper_controls_rejected": 7,
+  "lean_4_35_theorems": 34,
+  "prior_work_credited": "teorth/optimizationproblems PR #816 (exusiaiwei: 13<=B_5<=14, B_6<=20, B_7<=28, B_8<=36, B_9<=46)",
+  "zero_floats": true
+}

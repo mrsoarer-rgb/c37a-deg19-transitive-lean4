@@ -1,0 +1,5 @@
+name = "R4C37a"
+defaultTargets = ["R4C37a"]
+
+[[lean_lib]]
+name = "R4C37a"

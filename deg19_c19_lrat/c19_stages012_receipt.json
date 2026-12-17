@@ -1,0 +1,117 @@
+{
+  "problem": "C_37a_C19_Stages_0_1_2",
+  "zero_float_arithmetic": true,
+  "stage0_profiles": {
+    "survivor_count": 2,
+    "profiles": [
+      {
+        "k": 1,
+        "a_0": 19,
+        "s_18": 1,
+        "A_1_to_6": [
+          0,
+          -3,
+          0,
+          19,
+          0,
+          -17
+        ],
+        "parseval_l2": 45,
+        "excess": 6,
+        "s_1_to_6": [
+          1,
+          9,
+          33,
+          61,
+          66,
+          130
+        ],
+        "s_13_to_18": [
+          130,
+          66,
+          61,
+          33,
+          9,
+          1
+        ]
+      },
+      {
+        "k": 2,
+        "a_0": 38,
+        "s_18": 1,
+        "A_1_to_6": [
+          0,
+          -6,
+          0,
+          22,
+          0,
+          -18
+        ],
+        "parseval_l2": 52,
+        "excess": 6,
+        "s_1_to_6": [
+          1,
+          9,
+          34,
+          74,
+          144,
+          416
+        ],
+        "s_13_to_18": [
+          416,
+          144,
+          74,
+          34,
+          9,
+          1
+        ]
+      }
+    ]
+  },
+  "stage1_odd_vanishing": {
+    "double_counting_verified": true,
+    "w5_zero_s1": 0,
+    "w5_dup_pairs_s2": 0,
+    "w5_zero_s3": 0,
+    "w5_zero_s4_count": 9,
+    "w5_s4_balanced_hits": 0,
+    "w5_s4_min_w3_l2": 6,
+    "w5_zero_s6_count": 1464,
+    "w5_s6_balanced_hits": 0,
+    "w5_s6_min_bad_w3": 6,
+    "antipodal_proved": true
+  },
+  "stage2_p0_elimination": {
+    "self_intersecting_w6_orbits": 573,
+    "max_clique": 15,
+    "maximal_15_cliques": 36,
+    "maximal_14_cliques": 0,
+    "subsets_checked_0_to_4_removed": 69876,
+    "b56_mod2_hits": 0,
+    "p0_eliminated": true
+  },
+  "tamper_controls_passed": 5,
+  "tamper_details": {
+    "T1_stage0_relax_layer_bound": {
+      "tamper_rejected": true,
+      "extra_survivors": 952
+    },
+    "T2_stage1_zero_mask": {
+      "tamper_rejected": true,
+      "zero_s1": 1
+    },
+    "T3_stage1_slack_overflow_s4": {
+      "tamper_rejected": true,
+      "s4_hits": 54,
+      "s4_min_w3_l2": 6
+    },
+    "T4_stage2_fake_16clique": {
+      "tamper_rejected": true,
+      "max_clique": 16
+    },
+    "T5_stage2_zero_b56_clique": {
+      "tamper_rejected": true,
+      "mod2_hits": 2411
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "problem": "C_37a_C19_Complete_LRAT_Verification",
+  "zero_float_arithmetic": true,
+  "total_lrat_proofs_verified": 72311,
+  "total_failures": 0,
+  "total_cnf_bytes": 3248336878649,
+  "total_lrat_bytes": 951495045294,
+  "total_cnf_gib_str": "3025.25 GiB",
+  "total_lrat_gib_str": "886.15 GiB",
+  "p1_blocked_models_total": 6,
+  "p1_blocked_classes": [
+    [
+      61,
+      78,
+      1
+    ],
+    [
+      62,
+      84,
+      1
+    ],
+    [
+      66,
+      95,
+      1
+    ],
+    [
+      68,
+      130,
+      1
+    ],
+    [
+      83,
+      268,
+      2
+    ]
+  ],
+  "p2_si_twoway_pairs": [
+    [
+      62,
+      1226
+    ],
+    [
+      62,
+      1231
+    ],
+    [
+      72,
+      307
+    ],
+    [
+      72,
+      880
+    ],
+    [
+      137,
+      799
+    ]
+  ],
+  "p3_classes_covered": 86,
+  "stages": {
+    "P1_17_20": {
+      "count": 86,
+      "verified": 86,
+      "cnf_bytes": 3593175448,
+      "lrat_bytes": 4838380502,
+      "models_blocked": 0,
+      "two_way_escalations": 0
+    },
+    "P1_16": {
+      "count": 86,
+      "verified": 86,
+      "cnf_bytes": 3573856779,
+      "lrat_bytes": 5081309465,
+      "models_blocked": 6,
+      "two_way_escalations": 0
+    },
+    "P2_NONSI": {
+      "count": 52,
+      "verified": 52,
+      "cnf_bytes": 3179682643,
+      "lrat_bytes": 27517517364,
+      "models_blocked": 0,
+      "two_way_escalations": 0
+    },
+    "P2_SI": {
+      "count": 9557,
+      "verified": 9557,
+      "cnf_bytes": 220236770950,
+      "lrat_bytes": 582326898850,
+      "models_blocked": 0,
+      "two_way_escalations": 5
+    },
+    "P3": {
+      "count": 62530,
+      "verified": 62530,
+      "cnf_bytes": 3017753392829,
+      "lrat_bytes": 331730939113,
+      "models_blocked": 0,
+      "two_way_escalations": 0
+    }
+  },
+  "complete_jsonl_gz_sha256": "2004f8292e96ee617b0ac445cf44df249b1e77b7a8c3fe9c7dd9b39ddbba0776",
+  "complete_jsonl_gz_bytes": 7261678
+}

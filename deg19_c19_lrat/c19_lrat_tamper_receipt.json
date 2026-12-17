@@ -1,0 +1,100 @@
+{
+  "positive_witnesses_verified": 7,
+  "positive_witnesses": [
+    {
+      "witness": "P1_16_c61_p78",
+      "cnf_bytes": 42618240,
+      "lrat_bytes": 144885065,
+      "cnf_sha256": "46fd78d2a1b7f76023a1ea2c5012285cfd2583c842804ce7755ad1224fb94a52",
+      "lrat_sha256": "95b768ad5c752d59822c855cbfef9e33687661d16899f97cb05f5d972b8ac9bb",
+      "lrat_check_verified": true,
+      "diag": "c VERIFIED"
+    },
+    {
+      "witness": "P1_16_c83_p268",
+      "cnf_bytes": 43448359,
+      "lrat_bytes": 141538974,
+      "cnf_sha256": "906b8b74fdd8ded9d1fc439fcd8c088cede4e810c79de792c8f5c0cff668fa01",
+      "lrat_sha256": "bfb5f6fd94869a3689197d5bba1e818fbd74b21bfdab0941a3d4b1e8dfa179c5",
+      "lrat_check_verified": true,
+      "diag": "c VERIFIED"
+    },
+    {
+      "witness": "P1_17_20_c0_p0",
+      "cnf_bytes": 34006134,
+      "lrat_bytes": 4092,
+      "cnf_sha256": "0de4398c74e7429d766d97236690a6fb6596eea703e35a00af04e995fafbd357",
+      "lrat_sha256": "812bf57189f9f5df825a92b4c6366b7b45fa95ceddcfefb56934f39e0a4f6b19",
+      "lrat_check_verified": true,
+      "diag": "c VERIFIED"
+    },
+    {
+      "witness": "P1_17_20_c61_p78",
+      "cnf_bytes": 42842795,
+      "lrat_bytes": 114413204,
+      "cnf_sha256": "79855cb440b387ed30c9a0f46183c3b8348dc27c0f92d3166d0052059390e987",
+      "lrat_sha256": "a91f1aafeac540dc2a9ffd287bbc9de6d3b9fcf4138b186b8219bfaaa7c0bc42",
+      "lrat_check_verified": true,
+      "diag": "c VERIFIED"
+    },
+    {
+      "witness": "P2_NONSI_c0_p0",
+      "cnf_bytes": 75250422,
+      "lrat_bytes": 15982837,
+      "cnf_sha256": "ce6c702bda2c29fe2fc00ded96e2b642090ad27adc58fa917d0c8ae1e5c8eb45",
+      "lrat_sha256": "35427266e142dc66a7299a29ab216d6447bbe812f319a81802171505697e78e2",
+      "lrat_check_verified": true,
+      "diag": "c VERIFIED"
+    },
+    {
+      "witness": "P2_SI_c55_p62_q1226_2way",
+      "cnf_bytes": 57432680,
+      "lrat_bytes": 102431262,
+      "cnf_sha256": "29b569d6061d0ac10a149309d97760748e676ff9d95e712cc8ffb1b92326b73e",
+      "lrat_sha256": "8f45ad1af604fcf4ed493d26a4871c50ecf63316e91d6a53ad128430f7f78897",
+      "lrat_check_verified": true,
+      "diag": "c VERIFIED"
+    },
+    {
+      "witness": "P3_c40_p83_q330",
+      "cnf_bytes": 46122023,
+      "lrat_bytes": 104054764,
+      "cnf_sha256": "4dc1bf1970469a68800a7db214e1d755f4265c549fe44355f6e0601e52be55bd",
+      "lrat_sha256": "1cdb03643d3e943a8bb67133fd2fc39fdb230d9e45da011d95da19e00291a3d5",
+      "lrat_check_verified": true,
+      "diag": "c VERIFIED"
+    }
+  ],
+  "tamper_base_witness": "P1_17_20_c0_p0",
+  "tamper_controls_rejected": 7,
+  "tamper_details": {
+    "T1_lrat_drop_final_empty_clause": {
+      "rejected": true,
+      "diag": "REJECTED_PRECHECK: final line is not a hinted empty-clause derivation"
+    },
+    "T2_lrat_corrupt_hint_id": {
+      "rejected": true,
+      "diag": "c FAILED: multiple literals unassigned in hint 2: 2 3"
+    },
+    "T3_lrat_truncate_half": {
+      "rejected": true,
+      "diag": "REJECTED_PRECHECK: final line is not a hinted empty-clause derivation"
+    },
+    "T4_cnf_drop_unit_clause": {
+      "rejected": true,
+      "diag": "c FAILED: multiple literals unassigned in hint 73577: 1 253"
+    },
+    "T5_cnf_flip_literal_sign": {
+      "rejected": true,
+      "diag": "c NOT VERIFIED"
+    },
+    "T6_lrat_bogus_empty_hints": {
+      "rejected": true,
+      "diag": "c FAILED: multiple literals unassigned in hint 2: 2 3"
+    },
+    "T7_lrat_unhinted_empty": {
+      "rejected": true,
+      "diag": "REJECTED_PRECHECK: final line is not a hinted empty-clause derivation"
+    }
+  }
+}

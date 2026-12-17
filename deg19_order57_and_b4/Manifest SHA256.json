@@ -1,0 +1,67 @@
+{
+  "bundle": "C37a Degree 19 Order-57 Transitive Elimination and Unsymmetrized B4",
+  "command": "python3 -B -W error verify_deg19_order57_and_deg4_n10.py",
+  "cross_arch_replay": {
+    "aarch64_linux_canonical_sha256": "2649ed266234b757360f0a8462475479f272f8f564ea39e058ca1e8a9d631ffb",
+    "bit_for_bit_match": true,
+    "x86_64_linux_canonical_sha256": "2649ed266234b757360f0a8462475479f272f8f564ea39e058ca1e8a9d631ffb"
+  },
+  "files": {
+    "Proof Note.md": {
+      "bytes": 14547,
+      "sha256": "187bdf15463555676ccf6c99af2266551f0c3167b2b390668e61b6e5096289b7"
+    },
+    "README.md": {
+      "bytes": 1365,
+      "sha256": "725659b2f3ff9e5e190771a81324cf2737976ea1f48da97b3ecad811ac669514"
+    },
+    "data/deg19_order57_theorem/c19_c3_sol2_b.cert.json": {
+      "bytes": 7723,
+      "sha256": "226ee3e79de4d03ee8c87c1ef1d5fd6f87eab0d49bb8d59debb1c5f45cee85ba"
+    },
+    "data/deg19_order57_theorem/c19_c3_sol2_m1zero.cert.json": {
+      "bytes": 63120,
+      "sha256": "66a346171d1d75e79c46c99655c16020065a4853fa14daa6fafa86ba1409e425"
+    },
+    "data/deg19_order57_theorem/c19_c3_sol2_m3zero.cert.json": {
+      "bytes": 34471,
+      "sha256": "b771dc1b5c00a77a3898d9f5d3c3156ee6db3bbc1d4b557982e43553212556c9"
+    },
+    "data/deg19_order57_theorem/c19_c3_sol3_b_compact.cert.json": {
+      "bytes": 13271,
+      "sha256": "c2475ac958538f20504c763f775043c5c90e48945cf0ab195f8db11e4a0c576d"
+    },
+    "data/deg19_order57_theorem/c19_c3_sol3a_m1zero.cert.json": {
+      "bytes": 85134,
+      "sha256": "796991644eb38fcc72dc4922addeca814145cf1791db748e102435319ba43129"
+    },
+    "data/deg19_order57_theorem/c19_c3_sol3a_m3zero.cert.json": {
+      "bytes": 50474,
+      "sha256": "27f7af82f1b1f7118a5ce2f0939563047c0923d43072c4505eb11a46655b6097"
+    },
+    "data/deg19_order57_theorem/g19_agl1_19_3.txt": {
+      "bytes": 99,
+      "sha256": "69e2168de592ab3a95fd7693f799d3470c2b33e66cc550271cb71ba1c85cf949"
+    },
+    "data/deg4_n10_theorem/cert1_no_wt4.json": {
+      "bytes": 8423,
+      "sha256": "4dc540f4ef83308029befc87f2b35b67a4f00f2ec2a6e3b7a47950c6b654ecf0"
+    },
+    "data/deg4_n10_theorem/cert2_f0123_no_ov3.json": {
+      "bytes": 8896,
+      "sha256": "ed2ddf94795398fb42e1d2ac2f7e15019e5d1a15c1c3c1c07d0b78b896cb5a0d"
+    },
+    "data/deg4_n10_theorem/cert3_f0123_f0124.json": {
+      "bytes": 11003,
+      "sha256": "615f59b88519efa694c86be4ad6c067b01c114be4f7271d726d3e83ff821eb97"
+    },
+    "data/deg4_z2_theorem/h9_sharpness_witness.json": {
+      "bytes": 4135,
+      "sha256": "d9bfa4c3f1c93519e3ed8c03a2ff8f63ab2e7a0e605f4e14f834ce0703b90883"
+    },
+    "verify_deg19_order57_and_deg4_n10.py": {
+      "bytes": 40878,
+      "sha256": "5ccdbbcddfbf23e26ed930cc6b8a12bdd0d35924f469f79a84c0e06864d87aec"
+    }
+  }
+}

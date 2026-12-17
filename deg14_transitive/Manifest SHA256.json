@@ -1,0 +1,126 @@
+{
+  "bundle": "C37a Degree 14 Transitive Elimination",
+  "cross_arch_replay": {
+    "aarch64_linux": {
+      "canonical_sha256": "1a1d3586eaad4b7c078a2adbc3efba755b75db498a6775d03265e4eafe9b112b",
+      "elapsed_sec": 1.861,
+      "verified": true
+    },
+    "bit_for_bit_identical": true,
+    "x86_64_linux": {
+      "canonical_sha256": "1a1d3586eaad4b7c078a2adbc3efba755b75db498a6775d03265e4eafe9b112b",
+      "elapsed_sec": 0.883,
+      "verified": true
+    }
+  },
+  "file_count": 24,
+  "files": {
+    "Proof Note.md": {
+      "bytes": 9273,
+      "sha256": "2d8259a799500775eecb0884595e4e3dafccba9cfcb643ab076011ba2b33cb77"
+    },
+    "README.md": {
+      "bytes": 1851,
+      "sha256": "c346da6cee4ff273ef162de0fe77e3390bfe352bf781d5c95a1fe5dc71772505"
+    },
+    "data/m14_c14.cert.json": {
+      "bytes": 19855,
+      "sha256": "0fdba159f96108b8728ca948dc8f414e5ce57d5525201166bd3d612752391b1e"
+    },
+    "data/m14_c14.opb": {
+      "bytes": 1706460,
+      "sha256": "1a17c4d6252a7c77bedf39bed6df766453946600ea5ebbd6791296644efb5c15"
+    },
+    "data/m14_c14.txt": {
+      "bytes": 37,
+      "sha256": "256fc6d01a0fecb7227923ca0f2c04532df2c70acf496d43affc83114529a125"
+    },
+    "data/m14_c2_3_c7.cert.json": {
+      "bytes": 3095,
+      "sha256": "edaae7ac6218771957137aac15de632ced285a6038f3ea3216af973104da524a"
+    },
+    "data/m14_c2_3_c7.opb": {
+      "bytes": 285679,
+      "sha256": "7c0c477d50b3785284d9f8428225118e98fa4d1f75c283fad44bf061e65fdf7e"
+    },
+    "data/m14_c2_3_c7.txt": {
+      "bytes": 69,
+      "sha256": "f385c46e7e629fd941aa8a849b5f5a1d1946f5b1c7e16b5d7345b8cadf832d59"
+    },
+    "data/m14_c2_3_c7_dual.cert.json": {
+      "bytes": 4880,
+      "sha256": "928b2cd9e55c116399db3205f94338eae6ede3d661d30bd02a66d1623ba07a9d"
+    },
+    "data/m14_c2_3_c7_dual.opb": {
+      "bytes": 285684,
+      "sha256": "093121ac0e73228d3b95df48707e478f24ce78a41c58fb749399ac1ab604a451"
+    },
+    "data/m14_c2_3_c7_dual.txt": {
+      "bytes": 69,
+      "sha256": "851b303336f6972bd55bd400f8ab1abb2b6a46f1a0982cbddd0dd0695afb6dfb"
+    },
+    "data/m14_c7c7_c4.cert.json": {
+      "bytes": 558,
+      "sha256": "c70fea87a3eb1e5b4c93c9e639d715a6f674986b58ce1219ed6ff376861847c0"
+    },
+    "data/m14_c7c7_c4.opb": {
+      "bytes": 61416,
+      "sha256": "d9071d86f30bd4939b3cbbaf28a81565a23c28a30ae24d001244e15df3759bc2"
+    },
+    "data/m14_c7c7_c4.txt": {
+      "bytes": 101,
+      "sha256": "41aa186b414bfac07561abf6b192fd386fab1d6e438a09b917bfd5165e00fa38"
+    },
+    "data/m14_d7_reg.cert.json": {
+      "bytes": 23614,
+      "sha256": "cef733383cb01bb71bb9506692776af6b91ab859e0a28c9350cd9f199ef6ea70"
+    },
+    "data/m14_d7_reg.opb": {
+      "bytes": 1776961,
+      "sha256": "7314647a33a2e5870cc00a6e0cbe23a34da0711bdbdec2f307524b6b30feb312"
+    },
+    "data/m14_d7_reg.txt": {
+      "bytes": 69,
+      "sha256": "9c735cf08e1407171ac2895b93fd38d7c66fce9307fa6a20b976462b4995c340"
+    },
+    "data/m14_psl2_13.cert.json": {
+      "bytes": 289,
+      "sha256": "717b31c4bd3387e2e35b7b035ecc853ebd36d54f434b4a46bc7be70897c7652c"
+    },
+    "data/m14_psl2_13.opb": {
+      "bytes": 6287,
+      "sha256": "c4233584cee814c1a0f88bccd47b339cf348c1cfa43c9197e8cf8be91312c431"
+    },
+    "data/m14_psl2_13.txt": {
+      "bytes": 101,
+      "sha256": "ba0f4d2a1143b05dde12f93f06fc64cd24a7f9d56712aa35f303abaabc629905"
+    },
+    "data/m14_psl2_7_a4.cert.json": {
+      "bytes": 529,
+      "sha256": "f3411a490b479c326f3b853499b0942559c91d853c036fe0abe3d5aa2e242728"
+    },
+    "data/m14_psl2_7_a4.opb": {
+      "bytes": 51102,
+      "sha256": "742fcc829c00ce6ce2860286edcd65f34b2024f652bbab62bd6c2c4a1edd641b"
+    },
+    "data/m14_psl2_7_a4.txt": {
+      "bytes": 69,
+      "sha256": "8d83ae52ec95dd526506f3932a4a0b2a64f31491e5e9b3438001c0a461993885"
+    },
+    "verify_deg14_transitive.py": {
+      "bytes": 20932,
+      "sha256": "95a365f59b76dc54cfbbf66fb1245ba2594a5789d1335b3667da3a884643799a"
+    }
+  },
+  "python_canonical_sha256": "1a1d3586eaad4b7c078a2adbc3efba755b75db498a6775d03265e4eafe9b112b",
+  "python_verifier": "verify_deg14_transitive.py",
+  "summary": {
+    "farkas_leaves_6_non_iso": 26,
+    "farkas_leaves_all7": 32,
+    "minimal_groups_verified": 7,
+    "non_isomorphic_minimal_classes": 6,
+    "opb_rows_rebuilt_and_matched": 5647,
+    "positive_control_kushilevitz_6_3": "PASS",
+    "tamper_controls_rejected": "5/5"
+  }
+}
