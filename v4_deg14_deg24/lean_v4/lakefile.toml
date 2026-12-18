@@ -1,0 +1,6 @@
+name = "C37aV4"
+version = "4.0.0"
+defaultTargets = ["C37aV4"]
+
+[[lean_lib]]
+name = "C37aV4"

@@ -1,0 +1,47 @@
+'C37aV4.Soundness.farkas_leaf_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C37aV4.Soundness.bounded_farkas_leaf_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C37aV4.Soundness.binary_branch_unsat' does not depend on any axioms
+'C37aV4.Deg24KrawtchoukBounds.krawtchouk_lower_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C37aV4.Deg24KrawtchoukBounds.all_14_deg24_krawtchouk_bounds_certified' depends on axioms: [propext,
+ C37aV4.Deg24KrawtchoukBounds.all_14_deg24_krawtchouk_bounds_certified._native.native_decide.ax_1_1]
+'C37aV4.Deg14Krawtchouk.all_29_profiles_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C37aV4.Deg14Krawtchouk.seven_classes_eliminated_zero_lp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ C37aV4.Deg14Krawtchouk.seven_classes_eliminated_zero_lp._native.native_decide.ax_1_1]
+'C37aV4.Deg14Krawtchouk.order_11_eliminated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ C37aV4.Deg14Krawtchouk.order_11_eliminated._native.native_decide.ax_1_1]
+'C37aV4.Deg24_C3wrT811.c3_wr_t811_unsat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ C37aV4.Deg24_C3wrT811.c3_wr_t811_unsat._native.native_decide.ax_1_1]
+'C37aV4.Deg24_S2wrT1247.s2_wr_t1247_unsat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ C37aV4.Deg24_S2wrT1247.s2_wr_t1247_unsat._native.native_decide.ax_1_1]
+'C37aV4.Deg24_S2wrPSL211.s2_wr_psl211_unsat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ C37aV4.Deg24_S2wrPSL211.s2_wr_psl211_unsat._native.native_decide.ax_1_1]
+'C37aV4.Deg24_S2wrM11.s2_wr_m11_unsat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ C37aV4.Deg24_S2wrM11.s2_wr_m11_unsat._native.native_decide.ax_1_1]
+'C37aV4.Deg24_S4wrC6.s4_wr_c6_unsat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ C37aV4.Deg24_S4wrC6.s4_wr_c6_unsat._native.native_decide.ax_1_1]
+'C37aV4.Deg24_S4wrS3.s4_wr_s3_unsat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ C37aV4.Deg24_S4wrS3.s4_wr_s3_unsat._native.native_decide.ax_1_1]
+'C37aV4.Deg14_C13_200.all_200_zero_branch_eliminated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ C37aV4.Deg14_C13_200.all_200_zero_branch_eliminated._native.native_decide.ax_1_1]
+'C37aV4.Deg14_A9x1_5.a9_x_1_5_unsat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ C37aV4.Deg14_A9x1_5.a9_x_1_5_unsat._native.native_decide.ax_1_1]

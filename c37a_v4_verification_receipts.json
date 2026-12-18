@@ -1,0 +1,668 @@
+{
+  "version": "4.0.0",
+  "supersedes": {
+    "version": "3.0.0",
+    "zenodo_id": 25323371,
+    "doi": "10.5281/zenodo.25323371",
+    "concept_doi": "10.5281/zenodo.25226537"
+  },
+  "lean4_v4": {
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": false,
+    "module_count": 61,
+    "sorry_count": 0,
+    "core_soundness_axioms": {
+      "binary_branch_unsat": [],
+      "farkas_leaf_unsat": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "bounded_farkas_leaf_unsat": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "krawtchouk_lower_sound": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "all_29_profiles_valid": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "certificate_replay_tactic": "native_decide (Lean.ofReduceBool), paired with independent zero-float Python int replays across x86_64 and two independent aarch64 systems + hostile tamper rejection"
+  },
+  "frontier2_deg24": {
+    "krawtchouk_bounds_count": 14,
+    "krawtchouk_bounds": [
+      {
+        "w": 2,
+        "kind": "lower",
+        "bound": 218
+      },
+      {
+        "w": 3,
+        "kind": "lower",
+        "bound": 630
+      },
+      {
+        "w": 3,
+        "kind": "upper",
+        "bound": 1494
+      },
+      {
+        "w": 4,
+        "kind": "lower",
+        "bound": 85
+      },
+      {
+        "w": 4,
+        "kind": "upper",
+        "bound": 5944
+      },
+      {
+        "w": 5,
+        "kind": "upper",
+        "bound": 23739
+      },
+      {
+        "w": 6,
+        "kind": "upper",
+        "bound": 93518
+      },
+      {
+        "w": 7,
+        "kind": "lower",
+        "bound": 2418
+      },
+      {
+        "w": 7,
+        "kind": "upper",
+        "bound": 301898
+      },
+      {
+        "w": 8,
+        "kind": "lower",
+        "bound": 34258
+      },
+      {
+        "w": 8,
+        "kind": "upper",
+        "bound": 731829
+      },
+      {
+        "w": 9,
+        "kind": "lower",
+        "bound": 95076
+      },
+      {
+        "w": 10,
+        "kind": "lower",
+        "bound": 127964
+      },
+      {
+        "w": 11,
+        "kind": "lower",
+        "bound": 78769
+      }
+    ],
+    "complete_block_families": {
+      "12x2": "1/1",
+      "8x3": "2/2",
+      "6x4": "5/5",
+      "4x6": "16/16",
+      "total": "24/24"
+    },
+    "wreath_3x8": {
+      "covered_transitive": 45,
+      "total_transitive": 50,
+      "minimal_order_ge16_certified": 11,
+      "uncovered_regular_order8": [
+        "C8",
+        "C4xC2",
+        "C2^3",
+        "D8",
+        "Q8"
+      ]
+    },
+    "wreath_2x12": {
+      "covered_primitive": 6,
+      "total_primitive": 6,
+      "covered_transitive": 87,
+      "total_transitive": 301,
+      "minimal_transitive_certified": 7,
+      "minimal_transitive_total": 17
+    },
+    "total_farkas_records": 41,
+    "total_farkas_leaves": 3888,
+    "records": [
+      {
+        "file": "deg24_imprim_core_farkas.json",
+        "name": "S_12 wr C_2 (=A_12 wr C_2)",
+        "m": 12,
+        "k": 2,
+        "orbs": 91,
+        "c_vars": 20,
+        "leaves": 3,
+        "kb_cnt": 0
+      },
+      {
+        "file": "deg24_imprim_core_farkas.json",
+        "name": "S_8 wr C_3 (=A_8 wr C_3)",
+        "m": 8,
+        "k": 3,
+        "orbs": 249,
+        "c_vars": 42,
+        "leaves": 14,
+        "kb_cnt": 0
+      },
+      {
+        "file": "deg24_imprim_core_farkas.json",
+        "name": "S_4 wr S_6 (=A_4 wr S_6)",
+        "m": 4,
+        "k": 6,
+        "orbs": 210,
+        "c_vars": 37,
+        "leaves": 307,
+        "kb_cnt": 0
+      },
+      {
+        "file": "deg24_imprim_core_farkas.json",
+        "name": "S_2 wr S_12",
+        "m": 2,
+        "k": 12,
+        "orbs": 91,
+        "c_vars": 20,
+        "leaves": 66,
+        "kb_cnt": 0
+      },
+      {
+        "file": "deg24_imprim_core_farkas.json",
+        "name": "C_3 wr S_8 (=S_3 wr S_8)",
+        "m": 3,
+        "k": 8,
+        "orbs": 165,
+        "c_vars": 31,
+        "leaves": 235,
+        "kb_cnt": 0
+      },
+      {
+        "file": "deg24_imprim_core_farkas.json",
+        "name": "S_6 wr C_4 (=A_6 wr C_4)",
+        "m": 6,
+        "k": 4,
+        "orbs": 616,
+        "c_vars": 85,
+        "leaves": 136,
+        "kb_cnt": 0
+      },
+      {
+        "file": "deg24_imprim_core_farkas.json",
+        "name": "S_6 wr V_4 (=A_6 wr V_4)",
+        "m": 6,
+        "k": 4,
+        "orbs": 637,
+        "c_vars": 89,
+        "leaves": 756,
+        "kb_cnt": 0
+      },
+      {
+        "file": "deg24_4x6_complete_and_m11_farkas.json",
+        "name": "S_2 wr M_11 [completes ALL 6/6 PRIM12!]",
+        "m": 2,
+        "k": 12,
+        "orbs": 288,
+        "c_vars": 36,
+        "leaves": 16,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_4x6_complete_and_m11_farkas.json",
+        "name": "S_4 wr C_6 (=A_4 wr C_6)",
+        "m": 4,
+        "k": 6,
+        "orbs": 2635,
+        "c_vars": 264,
+        "leaves": 68,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_4x6_complete_and_m11_farkas.json",
+        "name": "S_4 wr S_3 (=A_4 wr S_3)",
+        "m": 4,
+        "k": 6,
+        "orbs": 2675,
+        "c_vars": 270,
+        "leaves": 116,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_3x8_t821_and_c2wrc4_farkas.json",
+        "name": "C_3 wr T(8,21) [(C_2^3):C_4]",
+        "m": 3,
+        "k": 8,
+        "orbs": 2890,
+        "c_vars": 271,
+        "leaves": 77,
+        "kb_cnt": 5
+      },
+      {
+        "file": "deg24_3x8_t821_and_c2wrc4_farkas.json",
+        "name": "C_3 wr (C_2 wr C_4) [order 64]",
+        "m": 3,
+        "k": 8,
+        "orbs": 2530,
+        "c_vars": 252,
+        "leaves": 61,
+        "kb_cnt": 5
+      },
+      {
+        "file": "deg24_3x8_agl18_s4wrc2_farkas.json",
+        "name": "C_3 wr (S_4 wr C_2)",
+        "m": 3,
+        "k": 8,
+        "orbs": 630,
+        "c_vars": 86,
+        "leaves": 34,
+        "kb_cnt": 0
+      },
+      {
+        "file": "deg24_3x8_agl18_s4wrc2_farkas.json",
+        "name": "C_3 wr AGL(1,8)",
+        "m": 3,
+        "k": 8,
+        "orbs": 1216,
+        "c_vars": 100,
+        "leaves": 33,
+        "kb_cnt": 0
+      },
+      {
+        "file": "deg24_3x8_psl27_kb_farkas.json",
+        "name": "C_3 wr PSL(2,7)",
+        "m": 3,
+        "k": 8,
+        "orbs": 516,
+        "c_vars": 54,
+        "leaves": 6,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_3x8_t8_6_d16_farkas.json",
+        "name": "C_3 wr T(8,6)  [D_16, 16]",
+        "m": 3,
+        "k": 8,
+        "orbs": 4435,
+        "c_vars": 369,
+        "leaves": 78,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_3x8_t8_7_c8c2_farkas.json",
+        "name": "C_3 wr T(8,7)  [C_8:C_2, 16]",
+        "m": 3,
+        "k": 8,
+        "orbs": 4630,
+        "c_vars": 389,
+        "leaves": 109,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_3x8_t8_8_qd16_farkas.json",
+        "name": "C_3 wr T(8,8)  [QD_16, 16]",
+        "m": 3,
+        "k": 8,
+        "orbs": 4375,
+        "c_vars": 361,
+        "leaves": 109,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_3x8_t8_9_c2xd8_farkas.json",
+        "name": "C_3 wr T(8,9)  [C_2 x D_8, 16]",
+        "m": 3,
+        "k": 8,
+        "orbs": 4756,
+        "c_vars": 406,
+        "leaves": 139,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_3x8_t8_10_4x2_2a_farkas.json",
+        "name": "C_3 wr T(8,10) [(4x2):2 a, 16]",
+        "m": 3,
+        "k": 8,
+        "orbs": 4696,
+        "c_vars": 398,
+        "leaves": 107,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_3x8_t8_11_4x2_2b_farkas.json",
+        "name": "C_3 wr T(8,11) [(4x2):2 b, 16]",
+        "m": 3,
+        "k": 8,
+        "orbs": 4696,
+        "c_vars": 398,
+        "leaves": 125,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_3x8_t8_12_sl23_farkas.json",
+        "name": "C_3 wr T(8,12) [SL(2,3), 24]",
+        "m": 3,
+        "k": 8,
+        "orbs": 2836,
+        "c_vars": 234,
+        "leaves": 53,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_3x8_t8_13_c2xa4_farkas.json",
+        "name": "C_3 wr T(8,13) [C_2 x A_4, 24]",
+        "m": 3,
+        "k": 8,
+        "orbs": 2896,
+        "c_vars": 242,
+        "leaves": 61,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_3x8_t8_14_s4_farkas.json",
+        "name": "C_3 wr T(8,14) [S_4, 24]",
+        "m": 3,
+        "k": 8,
+        "orbs": 2916,
+        "c_vars": 244,
+        "leaves": 61,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_2x12_prim_and_large_farkas.json",
+        "name": "S_2 wr M_12",
+        "m": 2,
+        "k": 12,
+        "orbs": 120,
+        "c_vars": 22,
+        "leaves": 12,
+        "kb_cnt": 5
+      },
+      {
+        "file": "deg24_2x12_prim_and_large_farkas.json",
+        "name": "S_2 wr PSL(2,11) [ALL 6/6 PRIM12!]",
+        "m": 2,
+        "k": 12,
+        "orbs": 915,
+        "c_vars": 63,
+        "leaves": 9,
+        "kb_cnt": 5
+      },
+      {
+        "file": "deg24_2x12_prim_and_large_farkas.json",
+        "name": "S_2 wr T(12,282) [15552]",
+        "m": 2,
+        "k": 12,
+        "orbs": 715,
+        "c_vars": 89,
+        "leaves": 12,
+        "kb_cnt": 5
+      },
+      {
+        "file": "deg24_2x12_prim_and_large_farkas.json",
+        "name": "S_2 wr T(12,288) [(A_5^2):D_8]",
+        "m": 2,
+        "k": 12,
+        "orbs": 435,
+        "c_vars": 64,
+        "leaves": 33,
+        "kb_cnt": 5
+      },
+      {
+        "file": "deg24_2x12_prim_and_large_farkas.json",
+        "name": "S_2 wr T(12,285) [2^5:S_6]",
+        "m": 2,
+        "k": 12,
+        "orbs": 490,
+        "c_vars": 66,
+        "leaves": 41,
+        "kb_cnt": 5
+      },
+      {
+        "file": "deg24_2x12_min_t162_t166_t246_farkas.json",
+        "name": "S_2 wr (A_4 wr C_3)",
+        "m": 2,
+        "k": 12,
+        "orbs": 1135,
+        "c_vars": 135,
+        "leaves": 40,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_2x12_min_t162_t166_t246_farkas.json",
+        "name": "S_2 wr T(12,166) [MIN 2^6:C_9]",
+        "m": 2,
+        "k": 12,
+        "orbs": 2355,
+        "c_vars": 197,
+        "leaves": 41,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_2x12_min_t162_t166_t246_farkas.json",
+        "name": "S_2 wr T(12,162) [MIN 2^4:(3^2:4)]",
+        "m": 2,
+        "k": 12,
+        "orbs": 2421,
+        "c_vars": 218,
+        "leaves": 76,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_2x12_min_t162_t166_t246_farkas.json",
+        "name": "S_2 wr T(12,246) [MIN 3^4:(2^3:4)]",
+        "m": 2,
+        "k": 12,
+        "orbs": 2575,
+        "c_vars": 259,
+        "leaves": 77,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_2x12_min_t162_t166_t246_farkas.json",
+        "name": "S_2 wr (S_3 wr C_4)",
+        "m": 2,
+        "k": 12,
+        "orbs": 2530,
+        "c_vars": 252,
+        "leaves": 61,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_2x12_nested_wreaths_farkas.json",
+        "name": "S_2 wr (S_6 wr C_2)",
+        "m": 2,
+        "k": 12,
+        "orbs": 406,
+        "c_vars": 62,
+        "leaves": 32,
+        "kb_cnt": 0
+      },
+      {
+        "file": "deg24_2x12_nested_wreaths_farkas.json",
+        "name": "S_2 wr (S_2 wr S_6)",
+        "m": 2,
+        "k": 12,
+        "orbs": 462,
+        "c_vars": 64,
+        "leaves": 60,
+        "kb_cnt": 0
+      },
+      {
+        "file": "deg24_2x12_nested_wreaths_farkas.json",
+        "name": "S_2 wr (S_4 wr C_3)",
+        "m": 2,
+        "k": 12,
+        "orbs": 1135,
+        "c_vars": 135,
+        "leaves": 178,
+        "kb_cnt": 0
+      },
+      {
+        "file": "deg24_2x12_min_t12_34_farkas.json",
+        "name": "S_2 wr T(12,34) [MIN (S_3^2):C_2]",
+        "m": 2,
+        "k": 12,
+        "orbs": 8727,
+        "c_vars": 572,
+        "leaves": 154,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_2x12_min_t12_40_farkas.json",
+        "name": "S_2 wr T(12,40) [MIN C_2 x (3^2:C_4)]",
+        "m": 2,
+        "k": 12,
+        "orbs": 8717,
+        "c_vars": 571,
+        "leaves": 154,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_2x12_min_t12_46_farkas.json",
+        "name": "S_2 wr T(12,46) [MIN 3^2:C_8]",
+        "m": 2,
+        "k": 12,
+        "orbs": 8307,
+        "c_vars": 518,
+        "leaves": 61,
+        "kb_cnt": 14
+      },
+      {
+        "file": "deg24_2x12_min_t12_47_farkas.json",
+        "name": "S_2 wr T(12,47) [MIN 3^2:Q_8]",
+        "m": 2,
+        "k": 12,
+        "orbs": 8343,
+        "c_vars": 524,
+        "leaves": 77,
+        "kb_cnt": 14
+      }
+    ]
+  },
+  "frontier1_deg14": {
+    "prime_divisors_eliminated_zero_float": [
+      11,
+      13
+    ],
+    "c13_total_leaves": 830,
+    "zero_lp_classes": 7,
+    "zero_float_s14_classes_total": 20,
+    "lean4_partial_subgroups_certified": 9,
+    "lean4_cycle_classes_certified": 11,
+    "subgroups_and_lean_cycles_leaves": 2176,
+    "additional_zero_float_cycles_leaves": 1169,
+    "subgroups_and_lean_cycles": [
+      {
+        "file": "deg14_subgroups_wave1_farkas.json",
+        "name": "(S_3 wr S_4) x 1^2",
+        "leaves": 2
+      },
+      {
+        "file": "deg14_subgroups_wave1_farkas.json",
+        "name": "(S_3 wr S_3) x S_5",
+        "leaves": 3
+      },
+      {
+        "file": "deg14_subgroups_wave1_farkas.json",
+        "name": "A_9 x 1^5 (=S_9 x 1^5)",
+        "leaves": 118
+      },
+      {
+        "file": "deg14_subgroups_wave1_farkas.json",
+        "name": "S_5 wr C_2 x 1^4",
+        "leaves": 73
+      },
+      {
+        "file": "deg14_subgroups_wave1_farkas.json",
+        "name": "A_5 x A_4 x A_4 x 1",
+        "leaves": 18
+      },
+      {
+        "file": "deg14_subgroups_wave1_farkas.json",
+        "name": "A_5 x A_4 x S_3 x S_2",
+        "leaves": 104
+      },
+      {
+        "file": "deg14_subgroups_wave1_farkas.json",
+        "name": "C_7 x S_5 x 1^2",
+        "leaves": 175
+      },
+      {
+        "file": "deg14_subgroups_wave2_farkas.json",
+        "name": "A_4 x A_4 x A_4 x 1^2",
+        "leaves": 667
+      },
+      {
+        "file": "deg14_subgroups_wave2_farkas.json",
+        "name": "C_7 x C_5 x 1^2",
+        "leaves": 707
+      },
+      {
+        "file": "deg14_cycles_wave3_lean_farkas.json",
+        "name": "cycle_10_3_1",
+        "leaves": 11
+      },
+      {
+        "file": "deg14_cycles_wave3_lean_farkas.json",
+        "name": "cycle_9_4_1",
+        "leaves": 110
+      },
+      {
+        "file": "deg14_cycles_wave3_lean_farkas.json",
+        "name": "cycle_7_3_3_1",
+        "leaves": 188
+      }
+    ],
+    "additional_zero_float_cycles": [
+      {
+        "name": "(9, 5)",
+        "leaves": 15
+      },
+      {
+        "name": "(6, 5, 3)",
+        "leaves": 8
+      },
+      {
+        "name": "(7, 4, 3)",
+        "leaves": 56
+      },
+      {
+        "name": "(7, 6, 1)",
+        "leaves": 100
+      },
+      {
+        "name": "(7, 5, 2)",
+        "leaves": 245
+      },
+      {
+        "name": "(8, 5, 1)",
+        "leaves": 178
+      },
+      {
+        "name": "(8, 6)",
+        "leaves": 73
+      },
+      {
+        "name": "(8, 3, 3)",
+        "leaves": 23
+      },
+      {
+        "name": "(7, 5, 1, 1)",
+        "leaves": 471
+      }
+    ]
+  }
+}

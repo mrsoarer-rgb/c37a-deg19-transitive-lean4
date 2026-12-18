@@ -3,3 +3,4 @@ lean/.lake/
 *.pyc
 deg19_c19_lrat/lrat-check
 *.o
+**/.lake/
